@@ -33,3 +33,26 @@ Hemos hecho más de 220 proyectos en 14 industrias. Por debajo, toda automatizac
 **Para:** grupos de hoteles y restaurantes, administradoras de propiedades, constructoras y contratistas, distribuidores mayoristas, grupos dentales, veterinarios y residencias de adultos mayores, transporte y logística, agencias de seguros, empresas de personal, bufetes de abogados, servicios para el hogar, clínicas dentales y estéticas, agencias de marketing, empresas con varias sedes, proveedores de TI, contadores.
 
 [marathonsystema.com/es](https://marathonsystema.com/es) · [Agendar una llamada](https://marathonsystema.com/es/agendar?utm_source=github&utm_campaign=profile)
+
+## Our public MCP server
+
+Assistants can search our solutions and read any page of the site directly. It is read-only, needs no account and stores nothing.
+
+```
+https://marathonsystema.com/mcp
+```
+
+| Tool | What it does |
+|---|---|
+| `search_solutions` | Finds solved problems from a description in plain words |
+| `get_page` | Reads a page of the site in Markdown |
+| `company_info` | Who we are, where we work, how a project is agreed |
+| `contact_options` | The ways to reach the team. It sends nothing |
+
+In Claude Code:
+
+```
+claude mcp add --transport http marathon-systema https://marathonsystema.com/mcp
+```
+
+Every page is also in Markdown at its own address with `.md` at the end. The summary for assistants is at https://marathonsystema.com/llms.txt.
