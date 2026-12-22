@@ -14,6 +14,12 @@ We've built over 220 projects in 14 industries. Underneath, every automation is 
 
 **For:** hotel and restaurant groups, property managers, construction and trade contractors, wholesale distributors, dental, veterinary and senior living groups, freight brokers and logistics, insurance agencies, staffing firms, law firms, home services, dental and aesthetic clinics, marketing agencies, companies with several locations, IT providers, accounting and bookkeeping firms.
 
+## Free to use
+
+- [What AI automation agencies charge](https://marathonsystema.com/tools/ai-automation-agency-prices): the printed prices of 105 agencies, each with its source. The data is a [CSV](https://marathonsystema.com/data/ai-automation-agency-prices-2026-12-21.csv) under CC BY 4.0.
+- [What Meta charges for WhatsApp](https://marathonsystema.com/tools/whatsapp-business-cost-calculator): your month, country by country, with the rates that start in January 2027.
+- [Electronic invoices into one Excel](https://marathonsystema.com/tools/xml-invoices-to-excel): the XML of eleven Latin American countries. The files never leave your browser.
+
 [marathonsystema.com](https://marathonsystema.com) · [Our work](https://marathonsystema.com/work) · [What changed in each project](https://marathonsystema.com/reviews) · [Book a call](https://marathonsystema.com/book?utm_source=github&utm_campaign=profile)
 
 ## En español
@@ -32,11 +38,17 @@ Hemos hecho más de 220 proyectos en 14 industrias. Por debajo, toda automatizac
 
 **Para:** grupos de hoteles y restaurantes, administradoras de propiedades, constructoras y contratistas, distribuidores mayoristas, grupos dentales, veterinarios y residencias de adultos mayores, transporte y logística, agencias de seguros, empresas de personal, bufetes de abogados, servicios para el hogar, clínicas dentales y estéticas, agencias de marketing, empresas con varias sedes, proveedores de TI, contadores.
 
+### Para usar gratis
+
+- [Cuánto cobran las agencias de automatización con IA](https://marathonsystema.com/es/herramientas/precios-agencias-automatizacion-ia): los precios publicados de 105 agencias, cada uno con su fuente.
+- [Cuánto cobra Meta por WhatsApp](https://marathonsystema.com/es/herramientas/calculadora-precios-whatsapp-business): su mes, país por país, con las tarifas que empiezan en enero de 2027.
+- [Facturas electrónicas en un solo Excel](https://marathonsystema.com/es/herramientas/facturas-xml-a-excel): el XML de once países de América Latina. Los archivos no salen de su navegador.
+
 [marathonsystema.com/es](https://marathonsystema.com/es) · [Agendar una llamada](https://marathonsystema.com/es/agendar?utm_source=github&utm_campaign=profile)
 
 ## Our public MCP server
 
-Assistants can search our solutions and read any page of the site directly. It is read-only, needs no account and stores nothing.
+Assistants can ask it what agencies charge or what WhatsApp costs, search our solutions and read any page of the site. It is read-only, needs no account and stores nothing.
 
 ```
 https://marathonsystema.com/mcp
@@ -46,6 +58,8 @@ https://marathonsystema.com/mcp
 |---|---|
 | `search_solutions` | Finds solved problems from a description in plain words |
 | `get_page` | Reads a page of the site in Markdown |
+| `ai_automation_agency_prices` | What AI automation agencies charge, by kind of price and country, with sources |
+| `whatsapp_business_cost` | What WhatsApp Business messages cost, by country, kind and volume, from Meta's rates |
 | `company_info` | Who we are, where we work, how a project is agreed |
 | `contact_options` | The ways to reach the team. It sends nothing |
 
