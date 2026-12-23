@@ -1,18 +1,21 @@
 # Marathon Systema
 
-Most companies use AI: somebody asks, and it writes an email. We take it much further, until it works on its own behind the company, without anyone asking, and you get to work on something bigger. Supplier invoices, orders, quotes that went quiet, calls, messages and reports get done by themselves. It runs next to the way you work today, and you compare the two. A hotel group gets back over 1,000 hours and US$20,000 a month, and marketing agencies save US$15,000. We are a software and AI studio, a team with many years of AI automations: over 220 projects in 14 industries, and there is none we can't build. For hotels, distributors, contractors, property managers, clinics, law and accounting firms, logistics, ecommerce and agencies across the Americas and Spain, in Spanish and English. We work for results: the first call and the analysis are on us, and the price is fixed in writing before we build. Marathon Systema LLC, Wyoming, USA. Not related to other companies named Marathon.
+Most companies use AI: somebody asks, and it writes an email. We take it much further, until it works on its own behind the company, without anyone asking, and you get to work on something bigger. Ads, leads, quotes, customer questions, renewals, orders, books and reports get done by themselves. It runs next to the way you work today, and you compare the two. We are a software and AI studio with many years of AI automations: over 220 projects in 14 industries, around fifteen systems in each, and there is none we can't build. For ecommerce, ad agencies, course creators and academies, software companies and apps, podcasts, short-term rentals, real estate, clinics, accounting, distributors, logistics, contractors, hotels and law firms, across the Americas and Spain, in Spanish and English. We work for results: the first call and the analysis are on us, and the price is fixed in writing before we build. Marathon Systema LLC, Wyoming, USA. Not related to other companies named Marathon.
 
 ## The work that gets done by itself
 
-- **Invoices that enter themselves**: supplier invoices read, checked and posted, and the bank reconciled. A hotel group gets back 1,000+ hours and US$20,000+ a month.
-- **Orders and documents nobody types**: what arrives by mail, message or paper reaches the system on its own, as that hotel group's files already do.
+- **Ads that keep selling**: new ones every week, every sale tied to the ad that brought it, and a budget that follows the profit.
 - **Quotes and clients that went quiet, brought back**: US$25,000+ in added revenue a month, and US$30,000+ from leads and follow-up.
 - **Every call and message answered and booked**: the whole front desk, connected to the calendar. US$50,000+ in sales a month, and 500 hours saved in customer service.
+- **Customers who stay**: early notice of who may leave, and a failed card that no longer ends in a cancellation.
+- **Orders and documents nobody types**: what arrives by mail, message or paper reaches the system on its own.
 - **Reports that build themselves**: marketing agencies save US$15,000 and 300 hours a month.
+- **Books that close themselves**: supplier invoices read and posted, and the bank reconciled. The finance team of a hotel group gets back 1,000+ hours a month.
+- **Apps, portals and AI inside your own product**.
 
-We've built over 220 projects in 14 industries. Underneath, every automation is the same work: understand the business and its customers, connect its systems and write the logic between them. There's none we can't build.
+We've built over 220 projects in 14 industries, around fifteen different systems in each. Underneath, every automation is the same work: understand the business and its customers, connect its systems and write the logic between them. There's none we can't build.
 
-**For:** hotel and restaurant groups, property managers, construction and trade contractors, wholesale distributors, dental, veterinary and senior living groups, freight brokers and logistics, insurance agencies, staffing firms, law firms, home services, dental and aesthetic clinics, marketing agencies, companies with several locations, IT providers, accounting and bookkeeping firms.
+**For:** ecommerce brands and Mercado Libre sellers, ad agencies and creative studios, course creators, coaches and online academies, software companies and subscription apps, podcasts, real estate and property managers, short-term rentals, distributors and wholesalers, freight and logistics, contractors, home services, construction and solar, restaurants, hotels and tours, clinics, dental and veterinary groups and medical tourism, law firms, accounting firms, insurance agencies, staffing firms, IT providers, companies with several locations.
 
 ## Free to use
 
@@ -24,19 +27,22 @@ We've built over 220 projects in 14 industries. Underneath, every automation is 
 
 ## En español
 
-Casi toda empresa ya usa la IA: alguien le pide un correo y ella lo escribe. Nosotros la llevamos mucho más lejos: a trabajar sola por detrás, sin que nadie le pida nada, para que usted se dedique a algo más grande. Las facturas de proveedores, los pedidos, las cotizaciones sin respuesta, las llamadas, los mensajes y los reportes se hacen solos. Primero la IA trabaja al lado de su equipo, y usted compara. A un grupo hotelero le devuelve más de 1,000 horas y US$20,000 al mes, y a agencias de marketing, US$15,000. Somos un estudio de software e IA, un equipo que lleva muchos años construyendo automatizaciones con IA: más de 220 proyectos en 14 industrias, y no hay una que no podamos hacer. Para hoteles, distribuidores, contratistas, administradoras de propiedades, clínicas, bufetes, contadores, logística, ecommerce y agencias de América y España, en español e inglés. Trabajamos por resultados: la primera llamada y el análisis van por nuestra cuenta y el precio se fija por escrito antes de construir. Marathon Systema LLC, Wyoming, EE. UU. No tiene relación con otras empresas llamadas Marathon.
+Casi toda empresa ya usa la IA: alguien le pide un correo y ella lo escribe. Nosotros la llevamos mucho más lejos: a trabajar sola por detrás, sin que nadie le pida nada, para que usted se dedique a algo más grande. Los anuncios, los prospectos, las cotizaciones, las preguntas de sus clientes, las renovaciones, los pedidos, las cuentas y los reportes se hacen solos. Primero la IA trabaja al lado de su equipo, y usted compara. Somos un estudio de software e IA, un equipo que lleva muchos años construyendo automatizaciones con IA: más de 220 proyectos en 14 industrias, unos quince sistemas en cada una, y no hay una que no podamos hacer. Para ecommerce, agencias de anuncios, creadores de cursos y academias, empresas de software y apps, podcasts, renta corta, inmobiliarias, clínicas, contadores, distribuidores, logística, contratistas, hoteles y bufetes de América y España, en español e inglés. Trabajamos por resultados: la primera llamada y el análisis van por nuestra cuenta y el precio se fija por escrito antes de construir. Marathon Systema LLC, Wyoming, EE. UU. No tiene relación con otras empresas llamadas Marathon.
 
 ### El trabajo que se hace solo
 
-- **Facturas que se registran solas**: las de proveedores se leen, se revisan y se anotan, y el banco queda conciliado. A un grupo hotelero le devuelve 1,000+ horas y US$20,000+ al mes.
-- **Pedidos y documentos que nadie pasa a mano**: lo que llega por correo, mensaje o papel entra solo al sistema, como ya entran los de ese grupo hotelero.
+- **Anuncios que siguen vendiendo**: nuevos cada semana, cada venta unida al anuncio que la trajo y un presupuesto que sigue a la ganancia.
 - **Cotizaciones y clientes que se quedaron sin respuesta, de vuelta**: US$25,000+ de facturación adicional al mes, y US$30,000+ con prospectos y seguimiento.
 - **Cada llamada y mensaje, contestado y agendado**: toda la recepción, conectada a la agenda. US$50,000+ en ventas al mes, y 500 horas ahorradas en servicio al cliente.
+- **Clientes que se quedan**: aviso a tiempo de quién está por irse, y una tarjeta rechazada que ya no termina en una baja.
+- **Pedidos y documentos que nadie pasa a mano**: lo que llega por correo, mensaje o papel entra solo al sistema.
 - **Reportes que se arman solos**: a agencias de marketing les ahorra US$15,000 y 300 horas al mes.
+- **Cuentas que se cierran solas**: las facturas de proveedores se leen y se anotan, y el banco queda conciliado. Al equipo de finanzas de un grupo hotelero le devuelve 1,000+ horas al mes.
+- **Apps, portales e IA dentro de su propio producto**.
 
-Hemos hecho más de 220 proyectos en 14 industrias. Por debajo, toda automatización es el mismo trabajo: entender el negocio y a su cliente, conectar sus sistemas y escribir la lógica que los une. No hay una que no podamos hacer.
+Hemos hecho más de 220 proyectos en 14 industrias, unos quince sistemas distintos en cada una. Por debajo, toda automatización es el mismo trabajo: entender el negocio y a su cliente, conectar sus sistemas y escribir la lógica que los une. No hay una que no podamos hacer.
 
-**Para:** grupos de hoteles y restaurantes, administradoras de propiedades, constructoras y contratistas, distribuidores mayoristas, grupos dentales, veterinarios y residencias de adultos mayores, transporte y logística, agencias de seguros, empresas de personal, bufetes de abogados, servicios para el hogar, clínicas dentales y estéticas, agencias de marketing, empresas con varias sedes, proveedores de TI, contadores.
+**Para:** marcas de ecommerce y vendedores de Mercado Libre, agencias de anuncios y estudios de creativos, creadores de cursos, coaches y academias en línea, empresas de software y apps de suscripción, podcasts, inmobiliarias y administradoras de propiedades, renta corta, distribuidores y mayoristas, transporte y logística, contratistas, servicios para el hogar, construcción y energía solar, restaurantes, hoteles y tours, clínicas, grupos dentales y veterinarios y turismo médico, bufetes de abogados, contadores, agencias de seguros, empresas de personal, proveedores de TI, empresas con varias sedes.
 
 ### Para usar gratis
 
