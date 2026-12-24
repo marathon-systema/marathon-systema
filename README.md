@@ -17,6 +17,10 @@ We've built over 220 projects in 14 industries, around fifteen different systems
 
 **For:** ecommerce brands and Mercado Libre sellers, ad agencies and creative studios, course creators, coaches and online academies, software companies and subscription apps, podcasts, real estate and property managers, short-term rentals, distributors and wholesalers, freight and logistics, contractors, home services, construction and solar, restaurants, hotels and tours, clinics, dental and veterinary groups and medical tourism, law firms, accounting firms, insurance agencies, staffing firms, IT providers, companies with several locations.
 
+## In the press
+
+- [La captura del SINPE no es un pago](https://delfino.cr/2026/12/la-captura-del-sinpe-no-es-un-pago): a column by Daniel Fung, our founder, on why a screenshot of a transfer is not a payment (Delfino.cr, 19 December 2026, in Spanish).
+
 ## Free to use
 
 - [What AI automation agencies charge](https://marathonsystema.com/tools/ai-automation-agency-prices): the printed prices of 105 agencies, each with its source. The data is a [CSV](https://marathonsystema.com/data/ai-automation-agency-prices-2026-12-21.csv) under CC BY 4.0.
@@ -43,6 +47,10 @@ Casi toda empresa ya usa la IA: alguien le pide un correo y ella lo escribe. Nos
 Hemos hecho más de 220 proyectos en 14 industrias, unos quince sistemas distintos en cada una. Por debajo, toda automatización es el mismo trabajo: entender el negocio y a su cliente, conectar sus sistemas y escribir la lógica que los une. No hay una que no podamos hacer.
 
 **Para:** marcas de ecommerce y vendedores de Mercado Libre, agencias de anuncios y estudios de creativos, creadores de cursos, coaches y academias en línea, empresas de software y apps de suscripción, podcasts, inmobiliarias y administradoras de propiedades, renta corta, distribuidores y mayoristas, transporte y logística, contratistas, servicios para el hogar, construcción y energía solar, restaurantes, hoteles y tours, clínicas, grupos dentales y veterinarios y turismo médico, bufetes de abogados, contadores, agencias de seguros, empresas de personal, proveedores de TI, empresas con varias sedes.
+
+### En la prensa
+
+- [La captura del SINPE no es un pago](https://delfino.cr/2026/12/la-captura-del-sinpe-no-es-un-pago): columna de Daniel Fung, nuestro fundador, en Delfino.cr (19 de diciembre de 2026).
 
 ### Para usar gratis
 
