@@ -24,6 +24,7 @@ We've built over 220 projects in 14 industries, around fifteen different systems
 ## Free to use
 
 - [What AI automation agencies charge](https://marathonsystema.com/tools/ai-automation-agency-prices): the printed prices of 105 agencies, each with its source. The data is a [CSV](https://marathonsystema.com/data/ai-automation-agency-prices-2026-12-21.csv) under CC BY 4.0.
+- [What US contractors' websites tell a customer](https://marathonsystema.com/blog/do-contractors-show-prices-on-their-websites): we read 6,025 of them. In 82 of every 100 there is no price, no answer time and no day to pick. [The table](https://github.com/marathon-systema/us-contractor-websites) is under CC BY 4.0.
 - [What Meta charges for WhatsApp](https://marathonsystema.com/tools/whatsapp-business-cost-calculator): your month, country by country, with the rates that start in January 2027.
 - [Electronic invoices into one Excel](https://marathonsystema.com/tools/xml-invoices-to-excel): the XML of eleven Latin American countries. The files never leave your browser.
 
@@ -55,6 +56,7 @@ Hemos hecho más de 220 proyectos en 14 industrias, unos quince sistemas distint
 ### Para usar gratis
 
 - [Cuánto cobran las agencias de automatización con IA](https://marathonsystema.com/es/herramientas/precios-agencias-automatizacion-ia): los precios publicados de 105 agencias, cada uno con su fuente.
+- [Qué le dice a un cliente la página de un contratista de Estados Unidos](https://marathonsystema.com/es/blog/contratistas-publican-precios-en-su-pagina-web): leímos 6,025. En 82 de cada 100 no hay precio, ni cuándo contestan, ni un día para elegir. [La tabla](https://github.com/marathon-systema/us-contractor-websites), con licencia CC BY 4.0.
 - [Cuánto cobra Meta por WhatsApp](https://marathonsystema.com/es/herramientas/calculadora-precios-whatsapp-business): su mes, país por país, con las tarifas que empiezan en enero de 2027.
 - [Facturas electrónicas en un solo Excel](https://marathonsystema.com/es/herramientas/facturas-xml-a-excel): el XML de once países de América Latina. Los archivos no salen de su navegador.
 
